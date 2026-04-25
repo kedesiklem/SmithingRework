@@ -1,0 +1,7 @@
+<Mod
+	name="Smithing Rework"
+	description="[h1]Smithing Rework[/h1]\n\nThis mod is just a fixed version of Forg's mod  [url=https://steamcommunity.com/workshop/filedetails/?id=2433986435]Smithing[/url]\n\n[hr]\n\n[h2]Content[/h2]\n[list]\n[*] - 2 wands + spell = one of those wands has a high chance to receive that spell as an always cast. The other wand is destroyed.\n[*] - Editing wand is possible in the anvil room\n[/list]\n\n[hr]\n[b]This mod is NOT MINE, I just did a fix, all credit goes to Forg![/b]"
+	tags=""
+	dont_upload_folders=".vscode"
+	dont_upload_files=".gitignore"
+> </Mod>
